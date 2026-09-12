@@ -110,6 +110,8 @@ templateEngineOverride: njk
 
 <p>Tap <strong>Tone</strong> for a short sound. Double-tap, or press and slide, to keep it on while you move the slider.</p>
 
+<p>Press and hold anywhere on the slider track to hear that pitch <em>together</em> with the one already set — a quick way to compare two notes and hear which pairs sound smooth (consonant) and which sound clashing (dissonant). Hold near a labeled note and it will snap right onto it.</p>
+
 <freq-lab></freq-lab>
 
 <p>Now play C4, then C5. Same letter, one octave. Do it four times.</p>
