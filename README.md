@@ -2,6 +2,10 @@
 
 A minimal Strudel song manager built with [11ty](https://www.11ty.dev/).
 
+## Live Site
+
+Visit the site at [https://integr8or.github.io/my-strudel/](https://integr8or.github.io/my-strudel/).
+
 ## Usage
 
 1.  **Start development server**: `npm start`
